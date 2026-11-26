@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "latest": "2026-11-26",
+  "reports": [
+    {
+      "date": "2026-11-26",
+      "title": "Poranny przegląd – 26 listopada 2026",
+      "path": "archiwum/2026-11-26.html",
+      "source_sha256": "3c03649aaa31c0f3f295c8c54a8baee19e374e4cc636017cb9dfa04419a83a1e"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Poranny przegląd — 25 listopada 2026",
+      "path": "archiwum/2026-11-25.html",
+      "source_sha256": "2dbf1f7445dece61f5b261e7d8acecb770f992c14eacd302011d19ff43e4d5b6"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Poranny przegląd — 24.11.2026",
+      "path": "archiwum/2026-11-24.html",
+      "source_sha256": "72cc0aaf6f09ad8fac08ac48412c3c362c06e25c77fe5b7b6352b025cc32caec"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Poranny przegląd — 23 listopada 2026",
+      "path": "archiwum/2026-11-23.html",
+      "source_sha256": "5df8c28dfda36fec4328a00f12f8c53ac0a9078340b4eb385b712e512511ff86"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "Poranny przegląd — 20 listopada 2026",
+      "path": "archiwum/2026-11-20.html",
+      "source_sha256": "caeefa5c686f28bcc9dcc6e895de43f90d7f1b48c277b5e08ceecc129ee7db35"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Poranny przegląd — 19 listopada 2026",
+      "path": "archiwum/2026-11-19.html",
+      "source_sha256": "7c8667301b8c7bf6dd4e55e42b663d4ed2facc3b8ab00146092e23aca727d697",
+      "note": "Wydanie w pierwotnym układzie"
+    }
+  ]
+}
